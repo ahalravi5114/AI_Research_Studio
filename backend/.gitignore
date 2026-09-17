@@ -1,0 +1,22 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+
+# Databases
+*.sqlite3
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+
+# IDEs
+.vscode/
+.idea/

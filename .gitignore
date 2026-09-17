@@ -1,0 +1,139 @@
+
+
+**pycache**/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+.eggs/
+.pytype/
+.ruff_cache/
+
+# Virtual environments
+
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables / secrets
+
+.env
+.env.*
+!.env.example
+
+# ================================
+
+# Backend - Runtime Data
+
+# ================================
+
+backend/data/
+backend/*.db
+backend/**/*.sqlite3
+backend/**/*.db
+
+# ChromaDB / Vector Store
+
+backend/data/chroma_db/
+backend/chroma_db/
+
+# Uploaded/generated documents
+
+backend/uploads/
+backend/documents/
+backend/temp/
+backend/tmp/
+
+# ================================
+
+# Node / Frontend
+
+# ================================
+
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/coverage/
+
+# npm logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ================================
+
+# IDE / Editors
+
+# ================================
+
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ================================
+
+# Operating System
+
+# ================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ================================
+
+# Logs
+
+# ================================
+
+*.log
+logs/
+
+# ================================
+
+# Temporary Files
+
+# ================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Python temporary/test files
+
+tmp_*.py
+test_*.pyc
+
+# ================================
+
+# Build / Cache
+
+# ================================
+
+.cache/
+.parcel-cache/
+dist/
+build/
+
+# ================================
+
+# Archives
+
+# ================================
+
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z

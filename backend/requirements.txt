@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langchain-groq
+langchain-community
+langchain-tavily
+langchain-huggingface
+wikipedia
+python-dotenv
+pydantic
+
+# Phase 3 — RAG dependencies
+pypdf
+python-docx
+chromadb
+sentence-transformers
+python-multipart
