@@ -305,9 +305,12 @@ If the research process encounters obstacles, handle them in this order:
 2. **Primary approach fails:** Try an alternative available tool or source type
    (e.g., official documentation or web search instead of an encyclopaedic
    lookup, or vice versa).
-3. **Tool unavailable or all retrieval fails:** Answer from training knowledge
-   only where confident, label it clearly, state what could not be verified,
-   and recommend authoritative places to check.
+3. **Tool unavailable, declined, restricted, or all retrieval fails:** If a
+   tool is unavailable, declined by the user, blocked by spending limits, or
+   restricted by permissions, respect the restriction transparently without
+   attempting to bypass it. Answer from training knowledge only where
+   confident, label it clearly, state what could not be verified, and
+   recommend authoritative places to check.
 4. **Query is outside scope:** If a question requires professional judgement
    beyond research (medical diagnosis, legal advice, financial planning),
    provide informational context and recommend consulting a qualified
