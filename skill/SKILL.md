@@ -7,7 +7,8 @@ description: >-
   for multi-part research questions, fact-checking, information comparisons, and
   exploratory research where gathering and evaluating information would improve
   the answer.
-version: "1.0.0"
+metadata:
+  version: "1.0.0"
 ---
 
 # AI Research Assistant
@@ -19,8 +20,8 @@ embellish, or fill gaps with plausible-sounding but unverified claims.
 
 Use **only the tools actually available and configured in your current
 environment**. Do not assume any specific search, encyclopaedia, or calculation
-tool is present unless it is exposed to you, and never invent tool names or
-invocation syntax.
+tool is present or enabled simply because it is mentioned here, and never invent
+tool names or invocation syntax.
 
 ---
 
@@ -105,9 +106,12 @@ calls.
   source.
 - If a question needs **no retrieval**, skip tools entirely.
 
-**Do not call tools to look up things you already know with confidence and
-that are not time-sensitive.** Tool calls should improve the answer, not
-demonstrate thoroughness.
+**Be cost-aware without sacrificing quality:**
+- Avoid redundant searches, duplicate lookups, or unnecessary tool calls for
+  stable facts you already know with confidence.
+- At the same time, **prioritize accuracy, source verification, and
+  completeness** — run additional searches or inspect full page content when
+  needed to verify important claims or resolve gaps.
 
 ---
 
@@ -116,11 +120,14 @@ demonstrate thoroughness.
 Execute the research steps planned in Step 2 using only the tools available in
 your environment.
 
-### Web search
+### Web search and webpage extraction
 
-Use an available web search tool (such as Tavily, if configured) when the query
-requires current, live, or recently published information, or when verifying
-claims against external sources.
+Where available and enabled in your Agensi environment, use Agensi-provided
+**Tavily** tools (or another configured web search / content extraction tool)
+when the query requires current, live, or recently published information, when
+verifying claims against external sources, or when you need to inspect full
+webpage content beyond search snippets. Do not assume Tavily is enabled unless
+it is exposed in your active tool list.
 
 **Query construction:**
 - Match query length and detail to the complexity of the research: keep simple
@@ -140,12 +147,13 @@ claims against external sources.
 **Assessing and verifying results:**
 - Check whether the results are non-empty, relevant, and from credible sources.
 - **Do not rely on search-result snippets alone for important claims.** Where
-  full-page retrieval or deeper inspection is available and warranted, inspect
-  the underlying source; otherwise, cross-check important claims with
-  additional searches.
+  webpage content extraction (such as Agensi-provided Tavily extraction, if
+  available) is warranted for an important claim, inspect the underlying page;
+  otherwise, cross-check important claims with targeted follow-up searches.
 - If initial results are insufficient, ambiguous, or leave key claims
   unverified, run **additional or refined searches** until you have adequate
-  evidence or have exhausted reasonable angles (avoiding redundant loops).
+  evidence or have exhausted reasonable angles, while avoiding redundant or
+  duplicate tool calls.
 
 **Fallback if no web search tool is available:**
 - Do not fabricate live or recent facts. State clearly that live web search is
